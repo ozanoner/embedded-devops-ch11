@@ -1,0 +1,19 @@
+{
+  "mcp": {
+    "servers": {
+      "espressif-engineering": {
+        "type": "remote",
+        "url": "https://ts-mcp.espressif.com/mcp"
+      },
+      "espressif-documentation": {
+        "type": "remote",
+        "url": "https://mcp.espressif.com/docs"
+      },
+      "esp-component-registry": {
+        "type": "remote",
+        "url": "https://components.espressif.com/mcp"
+      }
+    }
+  },
+  "model": "openrouter/particle-ai/particle-1:free"
+}
