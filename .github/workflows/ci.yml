@@ -44,3 +44,20 @@ jobs:
       - name: Check test outcome
         if: steps.devcontainer-test.outcome == 'failure'
         run: exit 1
+
+  architecture-diff:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Run architecture diff
+        uses: tt-a1i/archify/integrations/github-action@e34325a0509413d9e69b4c7a51ad7d79e6f28ab8
+        with:
+          github-token: ${{ github.token }}        
+          
