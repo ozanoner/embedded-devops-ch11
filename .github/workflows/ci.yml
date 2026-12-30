@@ -59,5 +59,7 @@ jobs:
       - name: Run architecture diff
         uses: tt-a1i/archify/integrations/github-action@e34325a0509413d9e69b4c7a51ad7d79e6f28ab8
         with:
-          github-token: ${{ github.token }}        
+          github-token: ${{ github.token }} 
+          diagram-path: docs/architecture.json
+                 
           

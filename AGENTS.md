@@ -73,6 +73,10 @@ when asked; the human completes it.
 4. Refresh the architecture diagram with the archify skill (never hand-edit it)
    and commit it as `docs(architecture): refresh diagram for ch11-vX.Y.Z`. CI
    comments the diagram diff but does not analyze C source.
+   Copy the candidate JSON that the Archify build step writes
+   (`build-*/candidate.json`) to `docs/architecture.json` and commit both files
+   together; CI compares `docs/architecture.json` between the base and head
+   commits. Do not copy the compact graph patch.
 5. Open a pull request. The build and the Wokwi test must pass.
 6. Stop after the merge. The human tags `main`:
 
